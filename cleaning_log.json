@@ -1,0 +1,16 @@
+{
+  "Region_text_normalized": 345,
+  "Category_text_normalized": 0,
+  "CustomerID_whitespace_trimmed": 12,
+  "Gender_labels_standardized": 208,
+  "OrderDate_unparseable": 0,
+  "duplicate_rows_removed": 30,
+  "Quantity_missing_imputed_median": 17,
+  "UnitPrice_missing_imputed_median": 15,
+  "Revenue_missing_imputed_median": 18,
+  "Region_missing_filled_unknown": 20,
+  "Gender_missing_filled_unknown": 45,
+  "CustomerID_missing_filled_unknown": 12,
+  "rows_dropped_unparseable_date": 0,
+  "final_row_count": 600
+}
